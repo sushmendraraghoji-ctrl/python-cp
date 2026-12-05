@@ -1,0 +1,6 @@
+{
+  "name": "PyLens",
+  "description": "PyLens is an intelligent Python debugging platform for students and developers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
